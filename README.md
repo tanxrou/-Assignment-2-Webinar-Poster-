@@ -36,7 +36,7 @@
 
 <blockquote>What motivation, insights or information did this career talk give us about how ICT jobs play a meaningful role in industry?</blockquote>
 
-<p align="center"><a href="./Reflection%20Assignment%202.pdf.pdf"><b>✍️ Read the reflection</b></a></p>
+<p align="center"><a href="./Reflection%20Assignment%202.pdf"><b>✍️ Read the reflection</b></a></p>
 
 <h2 id="details">🗂️ Details</h2>
 
