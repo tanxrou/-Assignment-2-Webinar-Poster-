@@ -3,10 +3,10 @@
 </p>
 
 <p align="center">
-  <a href="#about">About</a> •
-  <a href="#poster">Poster</a> •
-  <a href="#reflection">Reflection</a> •
-  <a href="#details">Details</a>
+  <a href="#about"><img src="https://img.shields.io/badge/adbout-0D1117?style=for-the-badge" /></a> 
+  <a href="#poster"><img src="https://img.shields.io/badge/poster-0D1117?style=for-the-badge" /></a> 
+  <a href="#reflection"><img src="https://img.shields.io/badge/reflection-0D1117?style=for-the-badge" /></a> 
+  <a href="#details"><img src="https://img.shields.io/badge/details-0D1117?style=for-the-badge" /></a>
 </p>
 
 <h2 id="about">👋 About</h2>
